@@ -78,3 +78,15 @@
 - Treinta y cinco pruebas acumuladas aprobadas.
 - Validación de laboratorio con correos reales pendiente.
 
+## 28/12/2026 - Prueba piloto con correo real
+
+- Extracción exitosa de cabeceras reales.
+- Reevaluación SPF: PASS.
+- Verificación criptográfica DKIM: PASS.
+- Resultado DMARC: NONE.
+- Consulta independiente de registros DNS.
+- Documentación de la discrepancia DMARC con Gmail.
+- Registro de las limitaciones de la evidencia SMTP.
+- Conservación privada de las evidencias originales.
+- Finalización del piloto preliminar.
+
