@@ -39,3 +39,16 @@
 - Se agregaron siete pruebas unitarias.
 - Queda pendiente la validacion con correos reales del laboratorio.
 
+## Implementación del validador DKIM
+
+- Desarrollo del módulo de verificación criptográfica DKIM.
+- Consulta de claves públicas mediante registros DNS TXT.
+- Identificación de dominios, selectores y algoritmos.
+- Generación de reportes estructurados en formato JSON.
+- Pruebas locales con claves RSA de 2048 bits.
+- Verificación de mensajes firmados y modificados.
+- Manejo de firmas ausentes y errores de DNS.
+- Cinco pruebas DKIM ejecutadas satisfactoriamente.
+- Validación con correos reales pendiente de la configuración
+  del proveedor de correo del laboratorio.
+
