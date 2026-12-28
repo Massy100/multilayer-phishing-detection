@@ -65,3 +65,16 @@
 - Veintiocho pruebas acumuladas aprobadas.
 - Validación con correos reales pendiente.
 
+## 28/12/2026 - Integración de la capa técnica
+
+- Creación del analizador unificado de correo electrónico.
+- Integración de extracción de cabeceras, SPF, DKIM y DMARC.
+- Asociación de resultados mediante SHA-256.
+- Manejo de evidencia SMTP externa.
+- Generación de reportes unificados en JSON.
+- Prevención del uso automático de cabeceras de autenticación
+  no verificadas.
+- Siete pruebas de integración aprobadas.
+- Treinta y cinco pruebas acumuladas aprobadas.
+- Validación de laboratorio con correos reales pendiente.
+
