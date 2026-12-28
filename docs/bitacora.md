@@ -29,3 +29,13 @@
 - Se definio la correspondencia privada de etiquetas.
 - Se protegieron los registros experimentales mediante gitignore.
 
+
+## 2026-12-27 - SPF Validator
+
+- Se implemento el modulo SPF.
+- Se integro PySPF para evaluar politicas DNS.
+- Se definieron los estados de autenticacion.
+- Se implemento el control de evidencias faltantes.
+- Se agregaron siete pruebas unitarias.
+- Queda pendiente la validacion con correos reales del laboratorio.
+
