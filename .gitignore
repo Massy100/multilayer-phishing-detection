@@ -28,3 +28,9 @@ ground_truth/
 .DS_Store
 Thumbs.db
 '@ | Add-Content .gitignore
+# Experimental working records
+/evaluations/baseline/*
+!/evaluations/baseline/.gitkeep
+
+/evaluations/post_protocol/*
+!/evaluations/post_protocol/.gitkeep

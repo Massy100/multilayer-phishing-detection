@@ -19,3 +19,13 @@
 - Se establecieron las metricas estadisticas.
 - Se documentaron las limitaciones de la investigacion.
 
+
+## 2026-12-27 - Evaluation data schemas
+
+- Se crearon cuatro plantillas CSV.
+- Se documento el diccionario de datos.
+- Se definieron los campos de evaluacion F2 y F3.
+- Se establecieron las convenciones de registro.
+- Se definio la correspondencia privada de etiquetas.
+- Se protegieron los registros experimentales mediante gitignore.
+
