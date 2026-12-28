@@ -8,3 +8,14 @@
 - Se documento el protocolo v1.0.
 - Queda pendiente su validacion antes de las pruebas.
 
+
+## 2026-12-27 - Experimental methodology
+
+- Se documento la metodologia experimental.
+- Se definieron las variables de investigacion.
+- Se establecio la composicion del corpus.
+- Se definieron las condiciones de evaluacion ciega.
+- Se documentaron las fases F0 a F5.
+- Se establecieron las metricas estadisticas.
+- Se documentaron las limitaciones de la investigacion.
+
