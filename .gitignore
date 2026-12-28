@@ -1,0 +1,30 @@
+@'
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Private research data
+private/
+originales/
+ground_truth/
+*.eml
+*.wav
+*.mp3
+
+# IDE
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+'@ | Add-Content .gitignore
