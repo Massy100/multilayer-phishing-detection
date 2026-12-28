@@ -52,3 +52,16 @@
 - Validación con correos reales pendiente de la configuración
   del proveedor de correo del laboratorio.
 
+## 28/12/2026 - Implementación del validador DMARC
+
+- Implementación del módulo de evaluación DMARC.
+- Consulta de políticas mediante registros DNS TXT.
+- Evaluación de alineación SPF y DKIM.
+- Soporte de alineación estricta y relajada.
+- Búsqueda de políticas en la jerarquía DNS.
+- Manejo de evidencia insuficiente y errores DNS.
+- Referencia técnica: RFC 9989.
+- Once pruebas unitarias DMARC aprobadas.
+- Veintiocho pruebas acumuladas aprobadas.
+- Validación con correos reales pendiente.
+
